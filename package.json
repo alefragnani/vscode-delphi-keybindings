@@ -27,6 +27,9 @@
         "workspace"
     ],
     "capabilities": {
+        "agentsWindow": {
+            "supported": true
+        },
         "virtualWorkspaces": true,
         "untrustedWorkspaces": {
             "supported": true
